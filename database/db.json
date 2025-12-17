@@ -32,13 +32,9 @@
         },
         {
             "id": 7,
-            "title": "Title 7~",
-            "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, cum! Architecto quam placeat labore ad minus in qui molestias accusantium eos facilis at reprehenderit id quas corporis neque, consectetur dicta."
-        },
-        {
-            "id": 1,
-            "title": "Title 1",
+            "title": "Title 7",
             "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, cum! Architecto quam placeat labore ad minus in qui molestias accusantium eos facilis at reprehenderit id quas corporis neque, consectetur dicta."
         }
+        
     ]
 }

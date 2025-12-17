@@ -2,15 +2,23 @@ import Article from '@/components/Article';
 import Container from '@/components/Container';
 import React from 'react';
 
-const blog = () => {
+export interface IGetArticles {
+    
+            id?: number ;
+            title?: string;
+           description?: string;
+        
+}
+async function blog ()  {
+     const result = await fetch("http://localhost:3001/articles")
+     const data = await result.json() as IGetArticles[];
+    //  console.log(data);
     return (
         <Container>
             <div className='grid grid-cols-4 gap-4 mt-4'>
-                <Article />
-                <Article />
-                <Article />
-                <Article />
-                <Article />
+                {data.map((item) => (
+                    <Article key={item.id} {...item}/>
+                ))}
             </div>
         </Container>
     );
