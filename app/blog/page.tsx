@@ -1,10 +1,11 @@
 import Article from '@/components/Article';
 import Container from '@/components/Container';
+import Link from 'next/link';
 import React from 'react';
 
 export interface IGetArticles {
     
-            id?: number ;
+            id?: string ;
             title?: string;
            description?: string;
         
@@ -17,7 +18,10 @@ async function blog ()  {
         <Container>
             <div className='grid grid-cols-4 gap-4 mt-4'>
                 {data.map((item) => (
-                    <Article key={item.id} {...item}/>
+                    <Link key={item.id} href={`/blog/${item.id}`}>
+                    <Article  {...item}/>
+                    </Link>
+                    
                 ))}
             </div>
         </Container>
