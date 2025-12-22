@@ -5,7 +5,8 @@ const Navbar = () => {
     return (
         <div className=' shadow p-5'>
             <Link className='mr-4' href={"/"}>Home</Link>
-            <Link href={"/blog"}>Blog</Link>
+            <Link className='mr-4' href={"/blog"}>Blog</Link>
+            <Link href={"/createBlog"}>Create</Link>
         </div>
     );
 }
